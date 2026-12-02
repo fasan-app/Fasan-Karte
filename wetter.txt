@@ -1,5 +1,5 @@
-IPMA Felder: ['country', 'data', 'dataUpdate', 'globalIdLocal', 'owner'] erste Zeile: {"precipitaProb": "0.0", "tMin": "8.9", "tMax": "14.9", "predWindDir": "NE", "idWeatherType": 2, "classWindSpeed": 1, "longitude": "-9.1286", "forecastDate": "2026-12-01", "latitude": "38.7660"}
+IPMA Felder: ['country', 'data', 'dataUpdate', 'globalIdLocal', 'owner'] erste Zeile: {"precipitaProb": "0.0", "tMin": "8.2", "tMax": "15.6", "predWindDir": "NE", "idWeatherType": 2, "classWindSpeed": 1, "longitude": "-9.1286", "forecastDate": "2026-12-02", "latitude": "38.7660"}
 IPMA Wettertypen erste Zeile: {"descWeatherTypeEN": "--", "descWeatherTypePT": "---", "idWeatherType": -99}
 Open-Meteo Felder: ['precipitation', 'precipitation_probability', 'temperature_2m', 'time', 'weather_code'] ['sunrise', 'sunset', 'time'] utc_offset_seconds: 0
-Sonne (Lissabon-Zeit): [{'datum': '2026-12-01', 'auf': '07:35', 'unter': '17:15'}, {'datum': '2026-12-02', 'auf': '07:36', 'unter': '17:15'}, {'datum': '2026-12-03', 'auf': '07:37', 'unter': '17:15'}, {'datum': '2026-12-04', 'auf': '07:38', 'unter': '17:15'}]
-wetter.json: {'stand': '2026-12-01T22:47+00:00', 'ort': 'Lissabon', 'ipma': 5, 'om': 96}
+Sonne (Lissabon-Zeit): [{'datum': '2026-12-02', 'auf': '07:36', 'unter': '17:15'}, {'datum': '2026-12-03', 'auf': '07:37', 'unter': '17:15'}, {'datum': '2026-12-04', 'auf': '07:38', 'unter': '17:15'}, {'datum': '2026-12-05', 'auf': '07:39', 'unter': '17:14'}]
+wetter.json: {'stand': '2026-12-02T21:42+00:00', 'ort': 'Lissabon', 'ipma': 5, 'om': 96}
