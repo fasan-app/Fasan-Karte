@@ -1,5 +1,5 @@
-https://overpass-api.de/api/interpreter Versuch 1: <urlopen error [Errno 101] Network is unreachable>
-https://overpass-api.de/api/interpreter Versuch 2: <urlopen error [Errno 101] Network is unreachable>
+https://overpass-api.de/api/interpreter Versuch 1: HTTP Error 502: Bad Gateway
+https://overpass-api.de/api/interpreter Versuch 2: HTTP Error 502: Bad Gateway
 https://overpass.private.coffee/api/interpreter Versuch 1: Expecting value: line 1 column 1 (char 0)
 https://overpass.private.coffee/api/interpreter Versuch 2: Expecting value: line 1 column 1 (char 0)
 Overpass nicht erreichbar, alte Datei bleibt

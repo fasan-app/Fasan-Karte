@@ -1,6 +1,5 @@
-IPMA Felder: ['country', 'data', 'dataUpdate', 'globalIdLocal', 'owner'] erste Zeile: {"precipitaProb": "0.0", "tMin": "7.1", "tMax": "14.0", "predWindDir": "NE", "idWeatherType": 1, "classWindSpeed": 1, "longitude": "-9.1286", "forecastDate": "2026-12-06", "latitude": "38.7660"}
+IPMA Felder: ['country', 'data', 'dataUpdate', 'globalIdLocal', 'owner'] erste Zeile: {"precipitaProb": "0.0", "tMin": "8.0", "tMax": "15.8", "predWindDir": "NE", "idWeatherType": 1, "classWindSpeed": 1, "longitude": "-9.1286", "forecastDate": "2026-12-07", "latitude": "38.7660"}
 IPMA Wettertypen erste Zeile: {"descWeatherTypeEN": "--", "descWeatherTypePT": "---", "idWeatherType": -99}
-om Versuch 1 fehlgeschlagen: HTTP Error 429: Too Many Requests
-om Versuch 2 fehlgeschlagen: HTTP Error 429: Too Many Requests
-om Versuch 3 fehlgeschlagen: HTTP Error 429: Too Many Requests
-wetter.json: {'stand': '2026-12-06T21:56+00:00', 'ort': 'Lissabon', 'ipma': 5}
+Open-Meteo Felder: ['precipitation', 'precipitation_probability', 'temperature_2m', 'time', 'weather_code'] ['sunrise', 'sunset', 'time'] utc_offset_seconds: 0
+Sonne (Lissabon-Zeit): [{'datum': '2026-12-07', 'auf': '07:41', 'unter': '17:14'}, {'datum': '2026-12-08', 'auf': '07:42', 'unter': '17:14'}, {'datum': '2026-12-09', 'auf': '07:42', 'unter': '17:14'}, {'datum': '2026-12-10', 'auf': '07:43', 'unter': '17:14'}]
+wetter.json: {'stand': '2026-12-07T03:35+00:00', 'ort': 'Lissabon', 'ipma': 5, 'om': 96}
