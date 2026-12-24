@@ -1,1 +1,5 @@
-umgebung.json ist jünger als 20 Stunden, kein neuer Abruf
+https://overpass-api.de/api/interpreter Versuch 1: <urlopen error [Errno 101] Network is unreachable>
+https://overpass-api.de/api/interpreter Versuch 2: <urlopen error [Errno 101] Network is unreachable>
+https://overpass.private.coffee/api/interpreter Versuch 1: HTTP Error 504: Gateway Time-out
+https://overpass.private.coffee/api/interpreter Versuch 2: HTTP Error 504: Gateway Time-out
+Overpass nicht erreichbar, alte Datei bleibt
